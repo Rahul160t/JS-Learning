@@ -16,7 +16,7 @@ console.log(3 + 3)
  //bigint
  //string => "  "
  //boolean => true or false
- //null =>standalone value
+ //null =>standalone value //empty value
  //undefined => variable that has not been assigned a value
  //symbol => unique
 
