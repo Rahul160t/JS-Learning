@@ -38,4 +38,24 @@ const myFunction = function() {
 
 // JavaScript is a dynamically typed language, which means you don't have to declare the data type of a variable explicitly. The data type is determined automatically based on the value assigned to the variable.
 
+//===================================================================================================
 
+//Stack (Primitive Data Types) and Heap (Reference Data Types OR Non-Primitive Data Types)
+
+let myName = 'Rahul'; // Stored in Stack
+
+let anotherName = myName;
+anotherName = 'Shubham';
+console.log(myName); // Rahul
+console.log(anotherName); // Shubham
+
+let userOne = {
+    email: "user@example.com", 
+    upi: "user@upi"
+}
+
+let userTwo = userOne;
+userTwo.email = "user2@example.com";
+
+console.log(userOne.email); // user@example.com
+console.log(userTwo.email); // user2@example.com
